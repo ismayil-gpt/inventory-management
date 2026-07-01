@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm --version)",
+      "Bash(where mongod *)",
+      "Bash(npm install *)",
+      "Bash(node seed.js)",
+      "Bash(npm run *)"
+    ]
+  }
+}
